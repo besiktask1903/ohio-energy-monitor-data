@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T04:20:00Z",
-  "count": 632,
+  "updated": "2026-12-23T18:31:11Z",
+  "count": 647,
   "candidates": [
     {
       "id": "https://www.facebook.com/groups/765775268387650/posts/1901162948182204",
@@ -25,7 +25,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -34,66 +34,97 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1533882813595886/posts/4618105888506881",
-      "url": "https://www.facebook.com/groups/1533882813595886/posts/4618105888506881",
-      "title": "is anyone's gas bill extremely high this month? - Facebook",
-      "snippet": "What people are saying. Many report significantly higher gas bills, often doubling or more, citing colder temperatures and increased gas prices.",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Ask Amarillo Anything",
-      "posted": "2026-12-18",
       "first_seen": "2026-12-23",
+      "group": "Ask Amarillo Anything",
+      "id": "https://www.facebook.com/groups/1533882813595886/posts/4618105888506881",
       "last_seen": "2026-12-23",
+      "posted": "2026-12-18",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
+        "lead": true,
+        "ohio": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "a9cdf1971dc2"
+      },
+      "snippet": "What people are saying. Many report significantly higher gas bills, often doubling or more, citing colder temperatures and increased gas prices.",
+      "source": "Facebook",
+      "title": "is anyone's gas bill extremely high this month? - Facebook",
+      "url": "https://www.facebook.com/groups/1533882813595886/posts/4618105888506881"
+    },
+    {
+      "id": "https://www.facebook.com/groups/223719749747902/posts/1449366857183179",
+      "url": "https://www.facebook.com/groups/223719749747902/posts/1449366857183179",
+      "title": "YoheElectric on Facebook: \"🌍 **LOOKING FOR A GCK LOW-VOLTAGE SWITCHGEAR SUPPLIER IN CHINA?** Hello industry professionals! We a…\"",
+      "snippet": "# YoheElectric on Facebook: \"🌍 LOOKING FOR A GCK LOW-VOLTAGE SWITCHGEAR SUPPLIER IN CHINA? Hello industry professionals! We a…\"\n\n🌍 LOOKING FOR A GCK LOW-VOLTAGE SWITCHGEAR SUPPLIER IN CHINA?\n\nHello industry professionals!\n\nWe are YOHE Electric, a China-based power equipment manufacturer.\n\nToday, we'…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Electrical Sub-station / transformer 33/11kv,11/0.415kv",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
         "ohio": false,
         "lead": true,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
-        "reason": "geography"
+        "reason": "keyword"
       }
     },
     {
-      "id": "https://www.facebook.com/groups/354872977926226/posts/29711728138480654",
-      "url": "https://www.facebook.com/groups/354872977926226/posts/29711728138480654",
-      "title": "Why are utility bills higher in winter? - Facebook",
-      "snippet": "Winter electric bills are 30 to 40% higher, mostly due to natural gas prices, and summer won't be much better. Cold temperatures also drove up",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "What's Up Delaware",
-      "posted": "2026-12-18",
       "first_seen": "2026-12-23",
+      "group": "What's Up Delaware",
+      "id": "https://www.facebook.com/groups/354872977926226/posts/29711728138480654",
       "last_seen": "2026-12-23",
+      "posted": "2026-12-18",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "ohio": false,
         "lead": false,
-        "hard_exclusion": true,
+        "ohio": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "a9cdf1971dc2"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Winter electric bills are 30 to 40% higher, mostly due to natural gas prices, and summer won't be much better. Cold temperatures also drove up",
+      "source": "Facebook",
+      "title": "Why are utility bills higher in winter? - Facebook",
+      "url": "https://www.facebook.com/groups/354872977926226/posts/29711728138480654"
     },
     {
       "id": "https://www.facebook.com/groups/627266990378510/posts/945468671891672",
@@ -118,7 +149,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -149,7 +180,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -158,35 +189,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1339030979518872/posts/29654794764182448",
-      "url": "https://www.facebook.com/groups/1339030979518872/posts/29654794764182448",
-      "title": "What heating systems work well for large insulated shops in ...",
-      "snippet": "Mini splits, propane furnaces, and radiant heat are popular choices for heating large insulated shops in Northwest Ohio without natural gas.",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Garages, Shops and Man Caves",
-      "posted": "2026-12-16",
       "first_seen": "2026-12-23",
+      "group": "Garages, Shops and Man Caves",
+      "id": "https://www.facebook.com/groups/1339030979518872/posts/29654794764182448",
       "last_seen": "2026-12-23",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "ohio": false,
         "lead": false,
-        "hard_exclusion": true,
+        "ohio": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "a9cdf1971dc2"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Mini splits, propane furnaces, and radiant heat are popular choices for heating large insulated shops in Northwest Ohio without natural gas.",
+      "source": "Facebook",
+      "title": "What heating systems work well for large insulated shops in ...",
+      "url": "https://www.facebook.com/groups/1339030979518872/posts/29654794764182448"
     },
     {
       "id": "https://www.facebook.com/groups/1207659241266105/posts/1523799626318730",
@@ -211,7 +242,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -242,7 +273,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -273,7 +304,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -304,7 +335,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -335,7 +366,69 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1054612548381536/posts/2609580929551349",
+      "url": "https://www.facebook.com/groups/1054612548381536/posts/2609580929551349",
+      "title": "Tim Pirie on Facebook: \"Dyna-Glo Electric Utility Garage Heater, 4800W, Black Paid $170 Located enderby Electric utility hea…\"",
+      "snippet": "# Tim Pirie on Facebook: \"Dyna-Glo Electric Utility Garage Heater, 4800W, Black Paid $170 Located enderby Electric utility hea…\"\n\nDyna-Glo Electric Utility Garage Heater, 4800W, Black Paid $170\nLocated enderby \n\nElectric utility heater improves the comfort level in unheated parking, storage and work…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "White lake buy and sell",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": false,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/highlandcountyohchat/posts/2336092893912759",
+      "url": "https://www.facebook.com/groups/highlandcountyohchat/posts/2336092893912759",
+      "title": "Tamsin Cmehil on Facebook: \"PLEASE MAIL A LETTER TO OHIO SENATOR SHANE WILKIN If you oppose the Barr Energy Center BESS site on …\"",
+      "snippet": "# Tamsin Cmehil on Facebook: \"PLEASE MAIL A LETTER TO OHIO SENATOR SHANE WILKIN If you oppose the Barr Energy Center BESS site on …\"\n\nPLEASE MAIL A LETTER TO OHIO SENATOR SHANE WILKIN\nIf you oppose the Barr Energy Center BESS site on Mad River Rd/ New Market Twp  ( south of St Rt 138, east side of M…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Highland County Chat",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -366,7 +459,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -397,7 +490,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -428,7 +521,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -459,12 +552,43 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/295329421561308/posts/1793085891785646",
+      "url": "https://www.facebook.com/groups/295329421561308/posts/1793085891785646",
+      "title": "Mike Von Rupp on Facebook: \"Data centers plan decades ahead. Your home can too. Duke Energy signed 6.7 GW of new large-load cont…\"",
+      "snippet": "# Mike Von Rupp on Facebook: \"Data centers plan decades ahead. Your home can too. Duke Energy signed 6.7 GW of new large-load cont…\"\n\nData centers plan decades ahead. Your home can too.\n\nDuke Energy signed 6.7 GW of new large-load contracts in NC and SC from March 2024 to April 2026 — 92% of it data…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Solar Energy for All",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
       }
     },
     {
@@ -490,7 +614,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -510,7 +634,8 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "queries": [
-        "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio"
+        "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
@@ -521,12 +646,43 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/576143130248603/posts/1931723368023899",
+      "url": "https://www.facebook.com/groups/576143130248603/posts/1931723368023899",
+      "title": "Let's Talk Warren County, Ohio! - Facebook",
+      "snippet": "HERE IN THE MIAMI VALLEY . WARNING NATURAL GAS FACILITY Centerpoint Energy WARNING HIGH VOLTAGE INSIDE YOUR SAFETY KEEP OUT NO.1 LEASE SMOKING",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Let's Talk Warren County, Ohio",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
       }
     },
     {
@@ -552,7 +708,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -583,12 +739,43 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1588162748068701/posts/4619404418277837",
+      "url": "https://www.facebook.com/groups/1588162748068701/posts/4619404418277837",
+      "title": "Kevin Carter on Facebook: \"In-case you haven't seen or received this notice from AES..... From AES: Your electric delivery rate…\"",
+      "snippet": "# Kevin Carter on Facebook: \"In-case you haven't seen or received this notice from AES..... From AES: Your electric delivery rate…\"\n\nIn-case you haven't seen or received this notice from AES.....\nFrom AES:\n\nYour electric delivery rates: What to expect through 2029\n\nWe know your electric bill is an i…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Huber Heights Ward 2 Information and Discussion Group",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
       }
     },
     {
@@ -614,7 +801,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -634,7 +821,9 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "queries": [
-        "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio"
+        "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
@@ -645,12 +834,136 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/community.news/posts/29553576954301257",
+      "url": "https://www.facebook.com/groups/community.news/posts/29553576954301257",
+      "title": "Jan Jacobs on Facebook: \"Is the Mid Ohio thing a done deal now? Just found this info. - accuracy unknown..... London is the w…\"",
+      "snippet": "1. Is this only a management/operations contract, or are we transferring ownership of the plant, lines, cash, and debt to the district like Plain City and London did?\n2. Will Mt. Sterling be its own separate rate zone, guaranteed in the contract, so our bills can't be pooled to pay for Plain City/Lo…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Current events in Mount Sterling, Ohio",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/284932685207159/posts/3015961055437628",
+      "url": "https://www.facebook.com/groups/284932685207159/posts/3015961055437628",
+      "title": "Is it fair for a landlord to increase rent by 30% just because the lease ...",
+      "snippet": "Hi all, the end of my current lease is approaching and my landlord wants to up my rent almost 20% without giving me even a 30 day notice.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "UK Real Estate",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1407105973112905/posts/2577355962754561",
+      "url": "https://www.facebook.com/groups/1407105973112905/posts/2577355962754561",
+      "title": "Imran Edwards on Facebook: \"⚡ THE JAECOO J5 BEV COLLECTION ⚡ The future is electric, and it looks this good! 🔋 Meet the all-elec…\"",
+      "snippet": "# Imran Edwards on Facebook: \"⚡ THE JAECOO J5 BEV COLLECTION ⚡ The future is electric, and it looks this good! 🔋 Meet the all-elec…\"\n\n⚡ THE JAECOO J5 BEV COLLECTION ⚡\n\nThe future is electric, and it looks this good! 🔋\n\nMeet the all-electric JAECOO J5 BEV collection – bold styling, modern technology …",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Cars/Bakkie for sale Western Cape",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/solarnemdiymalaysia/posts/2957369687979618",
+      "url": "https://www.facebook.com/groups/solarnemdiymalaysia/posts/2957369687979618",
+      "title": "Have you received your November ATAP energy bill? - Facebook",
+      "snippet": "Solar ATAP bill delays usually come from TNB's approval and meter update process, which can take several weeks, plus the way credits only apply",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Solar ATAP Malaysia",
+      "posted": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -676,7 +989,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -707,7 +1020,69 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/524825494342016/posts/3718201158337751",
+      "url": "https://www.facebook.com/groups/524825494342016/posts/3718201158337751",
+      "title": "Eric Engle on Facebook: \"Our UNELECTED PSC allowed this. It’s being challenged in the courts by WV Citizen Action Group, Ener…\"",
+      "snippet": "# Eric Engle on Facebook: \"Our UNELECTED PSC allowed this. It’s being challenged in the courts by WV Citizen Action Group, Ener…\"\n\nOur UNELECTED PSC allowed this. It’s being challenged in the courts by WV Citizen Action Group, Energy Efficient West Virginia and Solar United Neighbors, but it should …",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Mid-Ohio Valley Climate Action",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1624896321094784/posts/4644057265845326",
+      "url": "https://www.facebook.com/groups/1624896321094784/posts/4644057265845326",
+      "title": "ELCoE - Community Energy Group on Facebook: \"⚡ **Introducing ELCoE Real-Life Stories!** Real people. Real experiences. Real energy issues. We're …\"",
+      "snippet": "# ELCoE - Community Energy Group on Facebook: \"⚡ Introducing ELCoE Real-Life Stories! Real people. Real experiences. Real energy issues. We're …\"\n\n⚡ Introducing ELCoE Real-Life Stories!\nReal people. Real experiences. Real energy issues.\n\nWe're launching a new series sharing energy stories from acros…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Staple Hill and Mangotsfield Residents",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -738,7 +1113,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -769,7 +1144,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -800,38 +1175,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "keyword"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/1952000015681714/posts/2171653430383037",
-      "url": "https://www.facebook.com/groups/1952000015681714/posts/2171653430383037",
-      "title": "CONSERVE OHIO - Facebook",
-      "snippet": "Both Ohio and federal laws significantly speed up permitting for power lines and energy projects. lowered taxes on new power generation",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "CONSERVE OHIO",
-      "posted": "2026-12-19",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "queries": [
-        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "keyword",
-        "host": true,
-        "keyword": false,
-        "ohio": true,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -862,7 +1206,38 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1952000015681714/posts/2171653430383037",
+      "url": "https://www.facebook.com/groups/1952000015681714/posts/2171653430383037",
+      "title": "CONSERVE OHIO - Facebook",
+      "snippet": "Both Ohio and federal laws significantly speed up permitting for power lines and energy projects. lowered taxes on new power generation",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "CONSERVE OHIO",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -893,7 +1268,70 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1486620682843337/posts/1697189665119770",
+      "url": "https://www.facebook.com/groups/1486620682843337/posts/1697189665119770",
+      "title": "BJ Cooper on Facebook: \"A smaller hike is still a hike. Duke Energy Ohio's settlement would cut its proposed increase to $6.…\"",
+      "snippet": "# BJ Cooper on Facebook: \"A smaller hike is still a hike. Duke Energy Ohio's settlement would cut its proposed increase to $6.…\"\n\nA smaller hike is still a hike. Duke Energy Ohio's settlement would cut its proposed increase to $6.16 a month, down from $8.32 — over 25% less — and waive card payment f…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Darke Co Against Data Centers",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1426877022312766/posts/1696811645319301",
+      "url": "https://www.facebook.com/groups/1426877022312766/posts/1696811645319301",
+      "title": "Arc Power Solutions offers affordable electrical services in ...",
+      "snippet": "NOPEC is a nonprofit Ohio energy aggregator that buys and supplies the electricity used by 240 Ohio communities",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Northwest Ohio Contractors",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -924,12 +1362,43 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/463361494326321/posts/2148877745774679",
+      "url": "https://www.facebook.com/groups/463361494326321/posts/2148877745774679",
+      "title": "60% of electricity pricing options have decreased. 📉 ...",
+      "snippet": "➡️ The remaining 40% have stayed the same. Not a single price increase across the pricing bands and contract lengths in this release! Whilst many businesses",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "UK COMMERCIAL & RETAIL TO LET OR FOR SALE",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "ohio": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -955,7 +1424,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -986,7 +1455,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1017,7 +1486,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1048,7 +1517,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1079,7 +1548,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1172,7 +1641,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1234,7 +1703,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1296,7 +1765,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1482,7 +1951,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1544,7 +2013,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1606,7 +2075,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1668,44 +2137,12 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/1243069019046348/posts/30263289303264267",
-      "url": "https://www.facebook.com/groups/1243069019046348/posts/30263289303264267",
-      "title": "Ohio deregulation of electricity is a con job - Facebook",
-      "snippet": "Ohio ratepayers are more expensive than the default utility under the state's deregulated electricity market, Ohio law forbids electric",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "ashe co. in the know uncensored",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "queries": [
-        "site:facebook.com/groups (\"summer electric bill\" OR \"AC bill\" OR \"air conditioning bill\" OR \"bill this summer\") Ohio",
-        "site:facebook.com (\"electric supplier\" OR \"gas supplier\") Ohio"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "intent",
-        "host": true,
-        "keyword": true,
-        "ohio": true,
-        "lead": false,
-        "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "intent"
       }
     },
     {
@@ -1731,7 +2168,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1762,7 +2199,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1793,7 +2230,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1824,44 +2261,13 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
       }
-    },
-    {
-      "context": "facebook.com",
-      "first_seen": "2026-12-22",
-      "group": "clsificdos lredo tx",
-      "id": "https://www.facebook.com/groups/120177544995340/posts/3115146555498409",
-      "last_seen": "2026-12-22",
-      "posted": "2026-12-21",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
-      "queries": [
-        "site:facebook.com/groups (\"summer electric bill\" OR \"AC bill\" OR \"air conditioning bill\" OR \"bill this summer\") Ohio"
-      ],
-      "rules": {
-        "accepted": false,
-        "hard_exclusion": false,
-        "host": true,
-        "keyword": true,
-        "lead": true,
-        "ohio": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "100912eae5dc"
-      },
-      "snippet": "The old price: $30 a megawatt day (2024) The 'new' price - a whopping $666.50 a megawatt day. (2025) Electric rates are going up! jumping to $",
-      "source": "Facebook",
-      "title": "Need electricity? Looking to switch your current electricity provider?",
-      "url": "https://www.facebook.com/groups/120177544995340/posts/3115146555498409"
     },
     {
       "id": "https://www.facebook.com/groups/muminmelbourne/posts/4669510279973324",
@@ -1886,7 +2292,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1917,7 +2323,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1948,7 +2354,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -1980,7 +2386,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2011,7 +2417,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2042,7 +2448,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2063,7 +2469,8 @@
         "source": "rules"
       },
       "queries": [
-        "site:facebook.com (\"electric supplier\" OR \"gas supplier\") Ohio"
+        "site:facebook.com (\"electric supplier\" OR \"gas supplier\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": true,
@@ -2105,7 +2512,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2136,7 +2543,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2167,7 +2574,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2198,7 +2605,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2260,7 +2667,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2282,7 +2689,8 @@
       },
       "queries": [
         "site:facebook.com/groups (\"summer electric bill\" OR \"AC bill\" OR \"air conditioning bill\" OR \"bill this summer\") Ohio",
-        "site:facebook.com (\"electric supplier\" OR \"gas supplier\") Ohio"
+        "site:facebook.com (\"electric supplier\" OR \"gas supplier\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": true,
@@ -2324,7 +2732,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2333,16 +2741,17 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/215527071899266/posts/29358532450505341",
-      "url": "https://www.facebook.com/groups/215527071899266/posts/29358532450505341",
-      "title": "Facebook on Facebook: \"Could someone share their electric bill cost for November- December, IF you have natural gas as well…\"",
-      "snippet": "# Facebook on Facebook: \"Could someone share their electric bill cost for November- December, IF you have natural gas as well…\"\n\nCould someone share their electric bill cost for November- December, IF you have natural gas as well?\n- Group: Millbridge Community Waxhaw\n- Posted: 2026-12-21T23:34:45+00…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Millbridge Community Waxhaw",
-      "posted": "2026-12-21",
       "first_seen": "2026-12-22",
+      "group": "Millbridge Community Waxhaw",
+      "id": "https://www.facebook.com/groups/215527071899266/posts/29358532450505341",
       "last_seen": "2026-12-23",
+      "posted": "2026-12-21",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"summer electric bill\" OR \"AC bill\" OR \"air conditioning bill\" OR \"bill this summer\") Ohio",
         "site:facebook.com (\"electric supplier\" OR \"gas supplier\") Ohio",
@@ -2350,20 +2759,19 @@
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "ohio": false,
         "lead": false,
-        "hard_exclusion": false,
+        "ohio": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "a9cdf1971dc2"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Facebook on Facebook: \"Could someone share their electric bill cost for November- December, IF you have natural gas as well…\"\n\nCould someone share their electric bill cost for November- December, IF you have natural gas as well?\n- Group: Millbridge Community Waxhaw\n- Posted: 2026-12-21T23:34:45+00…",
+      "source": "Facebook",
+      "title": "Facebook on Facebook: \"Could someone share their electric bill cost for November- December, IF you have natural gas as well…\"",
+      "url": "https://www.facebook.com/groups/215527071899266/posts/29358532450505341"
     },
     {
       "id": "https://www.facebook.com/groups/248797492980487/posts/1972348147292071",
@@ -2388,7 +2796,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2419,7 +2827,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2450,7 +2858,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2481,7 +2889,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2512,7 +2920,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2574,7 +2982,40 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1243069019046348/posts/30263289303264267",
+      "url": "https://www.facebook.com/groups/1243069019046348/posts/30263289303264267",
+      "title": "Cliff Riley on Facebook: \"Ohio deregulation of electricity is a con job\"",
+      "snippet": "# Cliff Riley on Facebook: \"Ohio deregulation of electricity is a con job\"\nOhio deregulation of electricity is a con job\n- Author: Cliff Riley\n- Group: ashe co. in the know (uncensored)\n- Posted: 2026-12-21T17:05:13+00:00\n- Reactions: 0\n- Comment count: 0\n- Shares: 0\n- Privacy: Public group",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "ashe co. in the know uncensored",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"summer electric bill\" OR \"AC bill\" OR \"air conditioning bill\" OR \"bill this summer\") Ohio",
+        "site:facebook.com (\"electric supplier\" OR \"gas supplier\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "ohio": true,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2605,12 +3046,44 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/120177544995340/posts/3115146555498409",
+      "url": "https://www.facebook.com/groups/120177544995340/posts/3115146555498409",
+      "title": "Claudia E Marcelino Garcia Jr. on Facebook: \"⚡ Need electricity? Looking to switch your current electricity provider? Or maybe you’re looking for…\"",
+      "snippet": "# Claudia E Marcelino Garcia Jr. on Facebook: \"⚡ Need electricity? Looking to switch your current electricity provider? Or maybe you’re looking for…\"\n\n⚡ Need electricity? Looking to switch your current electricity provider?\n\nOr maybe you’re looking for an opportunity to earn extra income?\n\nI can hel…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "clsificdos lredo tx",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"summer electric bill\" OR \"AC bill\" OR \"air conditioning bill\" OR \"bill this summer\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "ohio": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -2636,7 +3109,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2667,7 +3140,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2699,7 +3172,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2730,7 +3203,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2761,7 +3234,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2792,7 +3265,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2823,7 +3296,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2855,7 +3328,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2886,7 +3359,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2948,7 +3421,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -2979,7 +3452,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3041,7 +3514,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3072,7 +3545,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3103,7 +3576,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3134,7 +3607,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3165,7 +3638,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3196,7 +3669,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3258,7 +3731,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3289,7 +3762,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3320,7 +3793,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3382,7 +3855,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3444,7 +3917,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3475,7 +3948,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3506,7 +3979,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3537,7 +4010,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3568,7 +4041,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3599,7 +4072,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3661,7 +4134,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3692,7 +4165,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3723,7 +4196,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3754,7 +4227,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3785,7 +4258,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3816,7 +4289,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3878,7 +4351,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3909,7 +4382,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -3971,7 +4444,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4002,7 +4475,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4064,7 +4537,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4095,7 +4568,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4113,10 +4586,12 @@
       "group": "Beavercreek OH Community",
       "posted": "2026-12-20",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "queries": [
         "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
-        "site:facebook.com/groups (\"no longer be part\" OR \"leaving the aggregation\" OR \"village aggregation\" OR \"township aggregation\") Ohio"
+        "site:facebook.com/groups (\"no longer be part\" OR \"leaving the aggregation\" OR \"village aggregation\" OR \"township aggregation\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
@@ -4127,7 +4602,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4189,7 +4664,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4251,7 +4726,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4282,7 +4757,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4313,7 +4788,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4344,7 +4819,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4406,7 +4881,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4437,7 +4912,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4468,7 +4943,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4499,7 +4974,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4530,7 +5005,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4561,7 +5036,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4686,7 +5161,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4717,7 +5192,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4841,7 +5316,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4903,7 +5378,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4921,12 +5396,14 @@
       "group": "Cincinnati, Ohio",
       "posted": "2026-12-19",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "queries": [
         "site:facebook.com/groups (\"setting up utilities\" OR \"set up electric\" OR \"start service\" OR \"transfer service\") Ohio",
         "site:facebook.com/groups (\"rate increase\" OR \"bill went up\" OR \"rate hike\") (electric OR gas) Ohio",
         "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
-        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio"
+        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
@@ -4937,7 +5414,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4968,7 +5445,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -4999,7 +5476,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5030,7 +5507,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5061,7 +5538,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5092,7 +5569,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5154,7 +5631,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5185,7 +5662,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5216,7 +5693,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5247,7 +5724,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5278,7 +5755,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5309,7 +5786,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5371,7 +5848,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5403,7 +5880,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5434,7 +5911,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5465,7 +5942,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5496,7 +5973,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5527,7 +6004,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5559,7 +6036,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5652,7 +6129,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5683,7 +6160,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5714,7 +6191,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5745,7 +6222,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5870,7 +6347,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5901,7 +6378,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5963,7 +6440,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -5986,7 +6463,8 @@
       "queries": [
         "site:facebook.com/groups (\"Apples to Apples\" OR PUCO OR \"energy choice\") Ohio",
         "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
-        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio"
+        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": true,
@@ -6028,7 +6506,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6059,7 +6537,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6090,7 +6568,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6121,7 +6599,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6154,7 +6632,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6217,7 +6695,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6241,7 +6719,8 @@
         "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Columbus OR Cincinnati OR Cleveland OR Dayton) Ohio",
         "site:facebook.com/groups (\"Apples to Apples\" OR PUCO OR \"energy choice\") Ohio",
         "site:facebook.com/groups (\"Ohio Edison\" OR \"Illuminating Company\" OR \"Toledo Edison\" OR \"FirstEnergy\") Ohio",
-        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio"
+        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": true,
@@ -6314,7 +6793,7 @@
         "ohio": false,
         "lead": true,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6345,7 +6824,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6376,7 +6855,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6469,7 +6948,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6500,7 +6979,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6593,7 +7072,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6624,7 +7103,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6717,7 +7196,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6748,7 +7227,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6810,7 +7289,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6934,7 +7413,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6965,7 +7444,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -6996,7 +7475,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7027,7 +7506,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7058,7 +7537,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7120,7 +7599,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7144,7 +7623,8 @@
         "site:facebook.com/groups (\"Apples to Apples\" OR PUCO OR \"energy choice\") Ohio",
         "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
         "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio",
-        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio"
+        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": false,
@@ -7155,7 +7635,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7251,7 +7731,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7283,7 +7763,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7314,7 +7794,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7323,35 +7803,36 @@
       }
     },
     {
-      "context": "facebook.com",
-      "first_seen": "2026-12-19",
-      "group": "",
       "id": "https://www.facebook.com/groups/1545768052393833/preview/1805165013927233",
-      "last_seen": "2026-12-19",
+      "url": "https://www.facebook.com/groups/1545768052393833/preview/1805165013927233",
+      "title": "Hello everyone I am looking for recommendations on who to use for ...",
+      "snippet": "Don't want to sign a new contract for 2 months. Any recommendations for an electric provider? Gexa just raised our rate when our contract expired. Melissa",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
       "posted": "",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "queries": [
-        "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Lima OR Findlay OR Zanesville OR Mansfield) Ohio"
+        "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Lima OR Findlay OR Zanesville OR Mansfield) Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
-        "hard_exclusion": true,
+        "semantic_accepted": false,
+        "reason": "geography",
         "host": true,
         "keyword": true,
-        "lead": false,
         "ohio": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "400edb3f3691"
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
       },
-      "snippet": "Hello everyone I am looking for recommendations on who to use for electricity company. My contract will expire next month and appreciate any feedback.",
-      "source": "Facebook",
-      "title": "Hello everyone I am looking for recommendations on who to use for ...",
-      "url": "https://www.facebook.com/groups/1545768052393833/preview/1805165013927233"
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
     },
     {
       "id": "https://www.facebook.com/groups/6189425137788992/posts/29836127742692066",
@@ -7376,7 +7857,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7407,12 +7888,44 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1380823935585257/posts/3142350469432586",
+      "url": "https://www.facebook.com/groups/1380823935585257/posts/3142350469432586",
+      "title": "Frank Matusik on Facebook: \"Another happy homeowner just reduced their average monthly electric bill from $171.02 down to only $…\"",
+      "snippet": "# Frank Matusik on Facebook: \"Another happy homeowner just reduced their average monthly electric bill from $171.02 down to only $…\"\n\nAnother happy homeowner just reduced their average monthly electric bill from $171.02 down to only $86.70. Now they are protected against every electric company incre…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "West Creek NJ Residents",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Akron OR Toledo OR Canton OR Youngstown) Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "ohio": false,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "d089ec36f57c"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -7431,7 +7944,8 @@
         "site:facebook.com/groups (\"Apples to Apples\" OR PUCO OR \"energy choice\") Ohio",
         "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
         "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio",
-        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio"
+        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": false,
@@ -7442,7 +7956,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7482,36 +7996,36 @@
       "url": "https://www.facebook.com/groups/460063847418574/posts/29498664503131789"
     },
     {
-      "id": "https://www.facebook.com/groups/868477638400660/posts/1728882992360116",
-      "url": "https://www.facebook.com/groups/868477638400660/posts/1728882992360116",
-      "title": "Cherie Knudson on Facebook: \"Well hello everybody got our first winter electric bill a 900 ft house and a $500 electric is this O…\"",
-      "snippet": "# Comments\n- Greg Gould: Ours is 1000 sq ft, about $575 this month, down from over $600. Gas bill $217, and water $119. I saw rumblings a couple days ago before I got the actual gas bill, and yeah, in time, something's gotta give.. Wild stuff, but, I hear wilder horror stories that dwarf my bills, s…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Big Bear, CA",
-      "posted": "2026-12-18",
       "first_seen": "2026-12-19",
+      "group": "Big Bear, CA",
+      "id": "https://www.facebook.com/groups/868477638400660/posts/1728882992360116",
       "last_seen": "2026-12-23",
+      "posted": "2026-12-18",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"why is my electric bill\" OR \"why is my gas bill\" OR \"makes no sense\" OR \"explain my bill\") Ohio",
         "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "ohio": false,
         "lead": false,
-        "hard_exclusion": false,
+        "ohio": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "a9cdf1971dc2"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Comments\n- Greg Gould: Ours is 1000 sq ft, about $575 this month, down from over $600. Gas bill $217, and water $119. I saw rumblings a couple days ago before I got the actual gas bill, and yeah, in time, something's gotta give.. Wild stuff, but, I hear wilder horror stories that dwarf my bills, s…",
+      "source": "Facebook",
+      "title": "Cherie Knudson on Facebook: \"Well hello everybody got our first winter electric bill a 900 ft house and a $500 electric is this O…\"",
+      "url": "https://www.facebook.com/groups/868477638400660/posts/1728882992360116"
     },
     {
       "id": "https://www.facebook.com/groups/1446868378911955/posts/4564576807141081",
@@ -7536,7 +8050,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7567,44 +8081,13 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
       }
-    },
-    {
-      "context": "facebook.com",
-      "first_seen": "2026-12-19",
-      "group": "West Creek NJ Residents",
-      "id": "https://www.facebook.com/groups/1380823935585257/posts/3142350469432586",
-      "last_seen": "2026-12-19",
-      "posted": "2026-12-18",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
-      "queries": [
-        "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Akron OR Toledo OR Canton OR Youngstown) Ohio"
-      ],
-      "rules": {
-        "accepted": false,
-        "hard_exclusion": true,
-        "host": true,
-        "keyword": true,
-        "lead": false,
-        "ohio": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "400edb3f3691"
-      },
-      "snippet": "Another happy homeowner just reduced their average monthly electric bill from $171.02 down to only $86.70. Signing up with them lowered my",
-      "source": "Facebook",
-      "title": "Another happy homeowner just reduced their average monthly ...",
-      "url": "https://www.facebook.com/groups/1380823935585257/posts/3142350469432586"
     },
     {
       "id": "https://www.facebook.com/groups/672415646122329/posts/30198944213042748",
@@ -7629,7 +8112,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7660,7 +8143,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7692,7 +8175,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7723,7 +8206,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7754,7 +8237,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7825,36 +8308,36 @@
       "url": "https://www.facebook.com/groups/381957799366105/posts/2232229337672266"
     },
     {
-      "id": "https://www.facebook.com/groups/1521896411371796/posts/4685875038307235",
-      "url": "https://www.facebook.com/groups/1521896411371796/posts/4685875038307235",
-      "title": "William Henry on Facebook: \"Just got my gas bill and averaging $35 a month. Last year it was $20. 1829 SF single story at 3150 e…\"",
-      "snippet": "# William Henry on Facebook: \"Just got my gas bill and averaging $35 a month. Last year it was $20. 1829 SF single story at 3150 e…\"\n\nJust got my gas bill and averaging $35 a month. Last year it was $20. 1829 SF single story at 3150 elevation in SW Idaho with gas heat and gas water. Took just over 3…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Wood Burning Stoves.",
-      "posted": "2026-12-18",
       "first_seen": "2026-12-18",
+      "group": "Wood Burning Stoves.",
+      "id": "https://www.facebook.com/groups/1521896411371796/posts/4685875038307235",
       "last_seen": "2026-12-23",
+      "posted": "2026-12-18",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"all electric home\" OR \"all-electric\" OR \"heat pump\" OR \"electric heat\") Ohio (\"electric bill\" OR rate)",
         "site:facebook.com/groups (\"winter gas bill\" OR \"heating bill\" OR \"furnace bill\" OR \"bill this winter\") Ohio"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "ohio": false,
         "lead": true,
-        "hard_exclusion": false,
+        "ohio": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "a9cdf1971dc2"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# William Henry on Facebook: \"Just got my gas bill and averaging $35 a month. Last year it was $20. 1829 SF single story at 3150 e…\"\n\nJust got my gas bill and averaging $35 a month. Last year it was $20. 1829 SF single story at 3150 elevation in SW Idaho with gas heat and gas water. Took just over 3…",
+      "source": "Facebook",
+      "title": "William Henry on Facebook: \"Just got my gas bill and averaging $35 a month. Last year it was $20. 1829 SF single story at 3150 e…\"",
+      "url": "https://www.facebook.com/groups/1521896411371796/posts/4685875038307235"
     },
     {
       "id": "https://www.facebook.com/groups/390984875042207/posts/2514502846023722",
@@ -7879,7 +8362,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -7941,7 +8424,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8096,7 +8579,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8128,7 +8611,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8159,7 +8642,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8190,7 +8673,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8252,7 +8735,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8283,7 +8766,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8314,7 +8797,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8345,7 +8828,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8376,7 +8859,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8407,7 +8890,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8440,7 +8923,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8458,12 +8941,14 @@
       "group": "Anything and Everything Huber Heights",
       "posted": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "queries": [
         "site:facebook.com/groups (\"budget billing\" OR \"levelized\" OR \"bill is so high\") Ohio (electric OR gas)",
         "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Columbus OR Cincinnati OR Cleveland OR Dayton) Ohio",
         "site:facebook.com/groups (\"Apples to Apples\" OR PUCO OR \"energy choice\") Ohio",
-        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio"
+        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
@@ -8474,7 +8959,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8483,36 +8968,37 @@
       }
     },
     {
-      "context": "facebook.com",
-      "first_seen": "2026-12-18",
-      "group": "Falls Village Forum Group",
       "id": "https://www.facebook.com/groups/379110862734746/posts/2182539292391885",
-      "last_seen": "2026-12-21",
+      "url": "https://www.facebook.com/groups/379110862734746/posts/2182539292391885",
+      "title": "John Snyder on Facebook: \"With the impending Eversource rate increase I was wondering if folks are changing their provider. If…\"",
+      "snippet": "# John Snyder on Facebook: \"With the impending Eversource rate increase I was wondering if folks are changing their provider. If…\"\n\nWith the impending Eversource rate increase I was wondering if folks are changing their provider. If so, any recommendation?\n- Author: John Snyder\n- Group: Falls Villag…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Falls Village Forum Group",
       "posted": "2026-12-17",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-23",
       "queries": [
         "site:facebook.com/groups (\"cheapest electric\" OR \"lowest rate\" OR \"good rate\") Ohio",
-        "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio"
+        "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
-        "hard_exclusion": true,
+        "semantic_accepted": false,
+        "reason": "geography",
         "host": true,
         "keyword": true,
-        "lead": false,
         "ohio": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "7d1ff5ede56c"
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "d089ec36f57c"
       },
-      "snippet": "# John Snyder on Facebook: \"With the impending Eversource rate increase I was wondering if folks are changing their provider. If…\"\n\nWith the impending Eversource rate increase I was wondering if folks are changing their provider. If so, any recommendation?\n- Author: John Snyder\n- Group: Falls Villag…",
-      "source": "Facebook",
-      "title": "John Snyder on Facebook: \"With the impending Eversource rate increase I was wondering if folks are changing their provider. If…\"",
-      "url": "https://www.facebook.com/groups/379110862734746/posts/2182539292391885"
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
     },
     {
       "context": "facebook.com",
@@ -8599,7 +9085,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8688,7 +9174,8 @@
         "site:facebook.com/groups (\"Ohio Edison\" OR \"Illuminating Company\" OR \"Toledo Edison\" OR \"FirstEnergy\") Ohio",
         "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
         "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio",
-        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio"
+        "site:facebook.com/groups (\"Provision Power\" OR \"Shipley Choice\" OR \"Powervine\" OR \"Eligo Energy\" OR \"CleanSky\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": false,
@@ -8699,7 +9186,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8779,12 +9266,13 @@
       "group": "Xenia Community Open Forum",
       "posted": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "queries": [
         "site:facebook.com/groups (\"budget billing\" OR \"levelized\" OR \"bill is so high\") Ohio (electric OR gas)",
         "site:facebook.com/groups (\"cheapest electric\" OR \"lowest rate\" OR \"good rate\") Ohio",
         "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Columbus OR Cincinnati OR Cleveland OR Dayton) Ohio",
-        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio"
+        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio",
+        "site:facebook.com/groups (\"renewal notice\" OR \"contract is up\" OR \"rate is expiring\" OR \"contract expired\") Ohio energy"
       ],
       "rules": {
         "accepted": false,
@@ -8795,7 +9283,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8826,7 +9314,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8857,7 +9345,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8888,7 +9376,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8919,7 +9407,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -8985,7 +9473,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -9047,7 +9535,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -9078,7 +9566,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -9109,7 +9597,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -9481,7 +9969,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -9884,7 +10372,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -10105,7 +10593,7 @@
         "ohio": false,
         "lead": true,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -10460,7 +10948,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -10491,7 +10979,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -10798,7 +11286,8 @@
         "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Columbus OR Cincinnati OR Cleveland OR Dayton) Ohio",
         "site:facebook.com/groups (\"Apples to Apples\" OR PUCO OR \"energy choice\") Ohio",
         "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
-        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio"
+        "site:facebook.com/groups (\"who do you use\" OR \"best rate\" OR recommend) (electric OR gas) Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": true,
@@ -11212,7 +11701,7 @@
         "ohio": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -11491,7 +11980,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -11550,7 +12039,8 @@
         "site:facebook.com/groups (\"electric bill\" OR \"gas bill\" OR \"electric supplier\") (Columbus OR Cincinnati OR Cleveland OR Dayton) Ohio",
         "site:facebook.com/groups (\"why is my electric bill\" OR \"why is my gas bill\" OR \"makes no sense\" OR \"explain my bill\") Ohio",
         "site:facebook.com/groups (\"Ohio Edison\" OR \"Illuminating Company\" OR \"Toledo Edison\" OR \"FirstEnergy\") Ohio",
-        "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio"
+        "site:facebook.com/groups (\"aggregation is ending\" OR \"aggregation ending\" OR \"opt out letter\" OR \"community aggregation\") Ohio",
+        "site:facebook.com/groups (\"switch electric\" OR \"switching suppliers\" OR \"change suppliers\") Ohio"
       ],
       "rules": {
         "accepted": true,
@@ -11968,7 +12458,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -12217,7 +12707,7 @@
         "ohio": true,
         "lead": true,
         "hard_exclusion": false,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -12465,7 +12955,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
@@ -12748,7 +13238,7 @@
         "ohio": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "a9cdf1971dc2"
+        "version": "d089ec36f57c"
       },
       "production": {
         "accepted": false,
